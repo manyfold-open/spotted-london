@@ -1,6 +1,6 @@
 # Spotted London Narra Agent (`spotted-guide`)
 
-Workspace files for the Manyfold agent `spotted-guide` (`agt_agq66frxtn7pnajpsidj2qhike`).
+Workspace files for the Manyfold agent `spotted-guide` (`agt_agrcyilsh5zclcfagh5ae4dwna`).
 
 ## Files
 
@@ -15,9 +15,9 @@ Workspace files for the Manyfold agent `spotted-guide` (`agt_agq66frxtn7pnajpsid
 Upload only agent files (`AGENTS.md`, `spotted.py`, `memory.py`, and `places-geo.json` when updated) with `mf`:
 
 ```bash
-mf --profile manyfold --agent-id agt_agq66frxtn7pnajpsidj2qhike files upload agent/AGENTS.md AGENTS.md
-mf --profile manyfold --agent-id agt_agq66frxtn7pnajpsidj2qhike files upload agent/spotted.py spotted.py
-mf --profile manyfold --agent-id agt_agq66frxtn7pnajpsidj2qhike files upload agent/memory.py memory.py
+mf --profile manyfold --agent-id agt_agrcyilsh5zclcfagh5ae4dwna files upload agent/AGENTS.md AGENTS.md
+mf --profile manyfold --agent-id agt_agrcyilsh5zclcfagh5ae4dwna files upload agent/spotted.py spotted.py
+mf --profile manyfold --agent-id agt_agrcyilsh5zclcfagh5ae4dwna files upload agent/memory.py memory.py
 ```
 
 Do not overwrite `CLAUDE.md` (which includes `@AGENTS.manyfold.md` + `@AGENTS.md`), `.manyfold-config-delivery`, `.narra/`, or secrets.

@@ -18,7 +18,7 @@ NARRA_GATEWAY_ENABLED=off
 NARRA_SYNC=off
 # NARRA_AGENT_TOKEN=
 # NARRA_API_ENDPOINT=https://api.netmind.chat
-NARRA_AGENT_ID=agt_agq66frxtn7pnajpsidj2qhike
+NARRA_AGENT_ID=agt_agrcyilsh5zclcfagh5ae4dwna
 NARRA_MATRIX_ID=@agent-b9908957:matrix.netmind.chat
 # Optional direct A2A override for Narra gateway fallback:
 # MANYFOLD_A2A_URL=
