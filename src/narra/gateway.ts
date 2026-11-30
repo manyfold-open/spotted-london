@@ -23,7 +23,7 @@ import { CATEGORIES, type Category } from '../shared/categories';
 import { parseRangesColumn } from '../shared/ranges';
 import type { Bindings, PopupRow } from '../types';
 
-export const SPOTTED_AGENT_ID = 'agt_agq66frxtn7pnajpsidj2qhike';
+export const SPOTTED_AGENT_ID = 'agt_agrcyilsh5zclcfagh5ae4dwna';
 export const SPOTTED_MATRIX_ID = '@agent-f9388b28:matrix.netmind.chat';
 
 const DEFAULT_APP_URL = 'https://app.manyfold.ai/spotted-london';
