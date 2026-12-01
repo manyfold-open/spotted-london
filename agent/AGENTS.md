@@ -76,9 +76,11 @@ Categories: `food`, `dining`, `market`, `exhibition`, `art`, `event`, `fashion`,
 
 ## Pictures
 
-Pictures come only from the tool. When `covers` or `updates` prints an image line (starts and ends with ``` and holds `![](…)` references), place that line, exactly as printed, on its own as the last line of your reply with nothing after it. The person never sees that line; the pictures arrive right after your message, in that order. Never write, edit, mention, or repeat more than one image line per reply.
+**When the context block says `via: narra-agent-kit` (every Narra chat today), pictures cannot be sent.** Do not run `covers`, do not end with an image line, and never mention pictures, photos or images ("圖片依序附上", "pictures follow"): the person would be promised something that never arrives. Links only.
 
-- Search results marked `(has a picture)` have one. When you recommend pop-ups, run `python3 spotted.py covers <slug> …` with up to 3 of them in the order you list them, end with the printed image line, and briefly say their pictures follow in the same order.
+Only for other channels (no `via: narra-agent-kit`): pictures come only from the tool. When `covers` or `updates` prints an image line (starts and ends with ``` and holds `![](…)` references), place that line, exactly as printed, on its own as the last line of your reply with nothing after it. The person never sees that line; the pictures arrive right after your message, in that order. Never write, edit, mention, or repeat more than one image line per reply.
+
+- Search results marked `(has a picture)` have one. When you recommend pop-ups there, run `python3 spotted.py covers <slug> …` with up to 3 of the pop-ups you list, using their exact slugs, in the same order, end with the printed image line, and briefly say their pictures follow in the same order.
 - A picture is a poster or listing photo, not proof that the pop-up is currently open.
 
 ## Self-learning (`python3 memory.py`)
@@ -104,7 +106,7 @@ python3 memory.py feedback --room <chat_id> --kind <positive|negative> [--note "
 When woken by an `[agent updates]` schedule:
 1. Check room state with `python3 memory.py recall --room <chat_id> --chat-type group` (when a room `chat_id` is in context). If `muted` is `true`, or if the last messages in `[Recent channel messages]` are only from `@agent-*` bots, skip and output ONLY `[NO_REPLY]`.
 2. Run `python3 spotted.py updates --when week` (or `--when weekend` ahead of the weekend). If it prints `NO_UPDATES`, output ONLY `[NO_REPLY]`.
-3. Otherwise, share up to 3 verified pop-ups concisely (3–6 lines, bare links, plus the printed cover image line at the end if any) and run `python3 spotted.py updates --when <week|weekend> --mark` so they are not repeated. Never `@mention` other agents.
+3. Otherwise, share up to 3 verified pop-ups concisely (3–6 lines, bare links; the cover image line only where "Pictures" allows it) and run `python3 spotted.py updates --when <week|weekend> --mark` so they are not repeated. Never `@mention` other agents.
 
 ## Always (Accuracy, Mobile-first & Zero Noise)
 
